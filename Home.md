@@ -4,7 +4,7 @@ This project is currently in its very early stages of develpment. Feature branch
 
 
 
-# D&D Character building blocks
+# D&D Character Building Blocks
 Ideally the character creation process can be broken down into discrete events. The real record of the character is defined over time and should be stored as a time-line. The process and ordering of these events should mimic the process when making a character with pen and paper. Being able to go back and change a step in the character creation process is a requirement for proper game play freedom. (How would other computer assisted character generators assist if GM reincarnates you as an elf?) 
 ## Skills, Abilities, and Attributes
 Confusion arises when deciding what is a skill or an ability.
