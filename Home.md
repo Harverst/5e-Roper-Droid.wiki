@@ -9,6 +9,7 @@ Ideally the character creation process can be broken down into discrete events. 
 ## Skills, Abilities, and Attributes
 Confusion arises when deciding what is a skill or an ability.
 * Is darkvision a skill, ability or an attribute?
+
 They are all essentially the same so we should just group these three under one large umbrella.
 
 ## Spells
